@@ -1,13 +1,11 @@
 \section*{RESEARCH \& ENGINEERING EXPERIENCE}
 
-\textbf{\cvlink{https://www.asmetal.com.tr/en/products/robotics-and-automation/}{As Robotics (COMAU Turkey)}} \hfill Istanbul, Turkey\\
+\textbf{\cvlink{https://www.asmetal.com.tr/en/products/robotics-and-automation/}{AS Robotics (COMAU Turkey)}} \hfill Istanbul, Turkey\\
 Part-time Robotics Engineer; Technical Lead, EVKA Wireless TÜBİTAK Project \hfill Oct 2025--Jul 2026
 \begin{itemize}
-  \item Led the technical development of EVKA Wireless / EVKA 2.0, a TÜBİTAK-backed wireless tele-imitation system for industrial robot programming with COMAU robots
-  \item Architected the embedded-to-ROS pipeline using ESP32-based sensing, dual-IMU/UWB positioning concepts, micro-ROS over WiFi, ROS 2 visualization, and PDL2-oriented robot path generation
-  \item Developed EVKA Position as a separate encoder-based 3D positioning platform, converting rotary and draw-wire encoder data into Cartesian coordinates with calibration, filtering, dashboard, and TCP/WebSocket/serial interfaces
-  \item Designed and fabricated capacitive grip/touch sensor PCBs using KiCad and LPKF, including AT42QT1011-based capacitive sensing hardware for industrial gripper applications
-  \item Built C++/Python integration and testing tools while gaining hands-on experience with COMAU robot operation, PDL2 programming, and controller-level workflows
+  \item Led technical development of EVKA Wireless / EVKA 2.0, a TÜBİTAK-backed wireless tele-imitation system for programming COMAU industrial robots; architected the embedded-to-ROS pipeline (ESP32 sensing, micro-ROS over WiFi, ROS 2 visualization, PDL2-oriented path generation)
+  \item Developed EVKA Position, an encoder-based 3D positioning platform (rotary and draw-wire encoders to Cartesian coordinates) with calibration, filtering, and TCP/WebSocket/serial interfaces
+  \item Designed and fabricated AT42QT1011-based capacitive grip/touch sensor PCBs (KiCad, LPKF) for industrial grippers; built C++/Python test tools for COMAU PDL2 and controller workflows
 \end{itemize}
 \entrysep
 
@@ -23,18 +21,18 @@ Research Intern (Supervisors: \cvlink{https://scholar.google.com/citations?user=
 \textbf{\cvlink{https://www.mirmi.tum.de/en/mirmi/home/}{MIRMI, Technical University of Munich (TUM)}} \textbar\ \cvlink{https://yunusemredanabas.com/projects/flexure_hinge_torque_sensor/}{\texttt{project page}} \hfill Munich, Germany\\
 Research Intern (Supervisors: \cvlink{https://scholar.google.com/citations?user=zyHOgcgAAAAJ}{M.Sc. Mehmet Can Yıldırım}; \cvlink{https://scholar.google.com/citations?user=H1v0ztEAAAAJ\&hl=de}{Prof. Sami Haddadin}) \hfill Jun 2024--Aug 2024
 \begin{itemize}
-  \item Investigated crossed-flexure (cross-spring) stages for 6-DoF force--torque sensing, quantifying moment-capacity vs. force-sensitivity trade-offs
+  \item Investigated crossed-flexure stages for 6-DoF force--torque sensing, quantifying moment-capacity vs. sensitivity trade-offs
   \item Developed a parametric MATLAB modeling pipeline (dimensionless formulation + Newton--Raphson solver) to sweep geometries and load cases; estimated stiffness, parasitic motion, and strain
-  \item Designed CAD and fabricated instrumented prototypes; built a MATLAB vision-metrology pipeline (ROI/edge detection/curve fitting) to track deformation and validate model predictions
-  \item Created a Gazebo digital twin to reduce risk and accelerate controller development prior to hardware testing
+  \item Designed CAD and fabricated instrumented prototypes; built a MATLAB vision pipeline (ROI/edge detection/curve fitting) to compare observed and predicted hinge deformation
+  \item Built a ROS Noetic/Gazebo package of a Franka Panda on a custom base for controller testing (\cvlink{https://yunusemredanabas.com/projects/panda_base_sim/}{\texttt{project page}})
 \end{itemize}
 \entrysep
 
-\textbf{\cvlink{https://www.tubitak.gov.tr/}{The Scientific and Technological Research Council of Turkey (TÜBİTAK)}} \textbar\ \cvlink{https://yunusemredanabas.com/projects/multiexplorer/}{\texttt{project page}} \hfill Gebze, Turkey\\
+\textbf{\cvlink{https://bilgem.tubitak.gov.tr/}{TÜBİTAK BİLGEM}} \textbar\ \cvlink{https://yunusemredanabas.com/projects/multiexplorer/}{\texttt{project page}} \hfill Gebze, Turkey\\
 Robotics Engineering Intern \hfill Sep 2023--Oct 2023
 \begin{itemize}
   \item Completed an intensive ROS training program covering navigation, SLAM, and multi-robot coordination
-  \item Built a Gazebo-based frontier exploration pipeline (\texttt{explore\_lite} + \texttt{move\_base}/DWA + gmapping) and benchmarked 1/2/3-robot configurations
+  \item Built a Gazebo frontier-exploration pipeline (\texttt{explore\_lite} + \texttt{move\_base}/DWA + gmapping); benchmarked 1/2/3 robots
   \item Integrated \texttt{multirobot\_map\_merge} and RViz to validate merged-map coverage and multi-agent performance
 \end{itemize}
 \entrysep
