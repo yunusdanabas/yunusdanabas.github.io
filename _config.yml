@@ -6,15 +6,15 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Yunus
 middle_name: Emre
 last_name: Danabaş
-contact_note: yunusdanabas@sabanciuniv.edu
+contact_note:
 
 description: >
-  Personal site of Yunus Emre Danabaş — robotics, control, and embedded systems research,
-  projects, and teaching at Sabancı University.
+  Personal site of Yunus Emre Danabaş, Ph.D. student in Electrical Engineering at The University of Texas at Dallas.
+  Robotics, control, and embedded systems, with earlier projects and teaching at Sabancı University.
 
-footer_text:
+footer_text: UT Dallas · Robot Control Lab.
 
-keywords: robotics, mechatronics, control systems, embedded systems, ROS, simulation, Sabancı University
+keywords: robotics, control systems, mechatronics, embedded systems, ROS, simulation, The University of Texas at Dallas, Sabancı University
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: yunusicon.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -30,7 +30,7 @@ back_to_top: true # set to false to disable the back to top button
 
 navbar_fixed: true
 footer_fixed: false
-enable_footer: false
+enable_footer: true
 
 # Dimensions
 max_width: 1200px # max width of the page
@@ -241,7 +241,7 @@ enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
 enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
-enable_masonry: true # enables automatic project cards arrangement
+enable_masonry: false # enables automatic project cards arrangement
 enable_math: true # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes
@@ -300,7 +300,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600;700&family=Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:
