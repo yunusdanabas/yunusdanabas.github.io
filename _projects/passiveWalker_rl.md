@@ -4,10 +4,10 @@ title: "Passive Walker RL — Curriculum-Driven Biped Locomotion in JAX & Brax"
 collection: projects
 importance: 5
 description: |
-  A three-stage pipeline (≤ 300 LoC per stage) that bootstraps a passive-dynamic biped
-  from a finite-state expert to a GPU-scale PPO policy in minutes.  MuJoCo supplies
-  fidelity; Brax pushes > 1 M env-steps s⁻¹ for massive sweeps, yielding smooth,
-  sample-efficient walking with a single 1 M-param network.
+  A three-stage curriculum (≤ 300 LoC per stage) that takes a passive-dynamic biped
+  from a finite-state expert to a PPO policy in JAX. MuJoCo supplies fidelity and Brax
+  supplies GPU-parallel training (> 1 M env-steps s⁻¹ on one RTX 4060 Ti), giving stable
+  downhill walking with a single ~1 M-param network. Graduation project at Sabancı University.
 permalink: /projects/passive_walker_rl/
 date: 2025-05-30
 category: Research Projects
@@ -37,7 +37,7 @@ author: Yunus Emre Danabaş
 > **Problem statement —** _How can a passive-dynamic biped learn a stable downhill gait in **fewer than 10⁶ simulation steps** on commodity hardware?_
 
 Bipedal walking is an under-actuated, contact-rich control problem; naïve RL burns millions of samples.  
-**Passive Walker RL** solves this with a **three-component curriculum**, each **≤ 300 lines of code**, executed end-to-end in JAX.
+**Passive Walker RL** approaches this with a **three-component curriculum**, each **≤ 300 lines of code**, executed end-to-end in JAX.
 
 | Stage                   | Engine & Size                        | Core Idea                                                              | One-Sentence Takeaway                                         | Wall-Clock †        |
 | ----------------------- | ------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------- |
@@ -49,7 +49,7 @@ Bipedal walking is an under-actuated, contact-rich control problem; naïve RL bu
 
 Why it matters  
 : _Curriculum beats brute force_ (an order-of-magnitude fewer samples);  
- _MuJoCo fidelity + Brax speed_ (> 1 M env-steps s⁻¹);  
+ _MuJoCo fidelity + Brax speed_ (> 1 M env-steps s⁻¹ on one RTX 4060 Ti);  
  _Compact yet expressive_ (1 M-param policy);  
  _Reproducible_ (hash-named artefacts, one-command replay);  
  _Open_ (≈ 6 k LoC, MIT).

@@ -10,7 +10,7 @@ collection: projects
 importance: 6
 category: Research Projects
 tags: [robotics, ROS, ROS 2, Baxter, Gazebo, MoveIt]
-img: /assets/img/baxter_robot.png
+img: /assets/img/baxter/baxter_robot_thumb.jpg
 ---
 
 <div class="mb-3">

@@ -3,7 +3,7 @@ layout: page
 title: "DiffSwing: Neural Cart-Pole Control with JAX & MuJoCo"
 collection: projects
 importance: 6
-description: A hybrid control system that combines neural network energy shaping with classical LQR stabilization for cart-pole swing-up. Trained end-to-end in differentiable JAX simulation with real-time MuJoCo deployment achieving 98% success rate and 1.9s swing-up time.
+description: A hybrid control system that combines neural network energy shaping with classical LQR stabilization for cart-pole swing-up. Trained end-to-end in differentiable JAX simulation and run in real time in MuJoCo; on the tested initial conditions it reached a 98% success rate and a 1.9 s average swing-up.
 permalink: /projects/mujoco_cartpole/
 date: 2025-01-01
 category: Course Projects
@@ -33,15 +33,15 @@ img: /assets/img/MuJoCo_CartPole.png
 
 **DiffSwing** is a solo project for **ME58006 (graduate course, Sabancı University)**: a hybrid control system that solves the classic cart-pole swing-up problem by combining:
 
-- **Neural energy shaping** for robust swing-up from arbitrary initial conditions
+- **Neural energy shaping** for robust swing-up from a wide range of initial conditions
 - **Classical LQR control** for precise stabilization around the upright position
 - **End-to-end differentiable training** in JAX for sample-efficient policy learning
 
 ### Key Achievements
 
-- **98% success rate** across wide initial pose/velocity distributions
+- **98% success rate** across the tested initial pose/velocity distributions
 - **1.9s average swing-up time** from pendant position
-- **Real-time deployment** at 1 kHz in MuJoCo 3.x
+- **Real-time MuJoCo runs** at 1 kHz (MuJoCo 3.x)
 - **Training efficiency**: < 5 minutes on CPU using analytical gradients
 
 <div align="center">

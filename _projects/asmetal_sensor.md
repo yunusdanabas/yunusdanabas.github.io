@@ -15,7 +15,7 @@ img: /assets/img/asmetal_sensor/thumbnail.png
 
 ## 1. Overview
 
-This project documents the capacitive grip/touch sensing hardware I developed at **As Robotics (COMAU Turkey)** for industrial gripper applications. The prototype is built around the **Microchip AT42QT1011** and was designed to provide a compact digital touch signal that could be integrated into a robot end-effector.
+This project documents the capacitive grip/touch sensing hardware I developed at **AS Robotics (COMAU Turkey)** for industrial gripper applications. The prototype is built around the **Microchip AT42QT1011** and was designed to provide a compact digital touch signal that could be integrated into a robot end-effector.
 
 The main motivation was practical: the intended sensor IC was **not available locally in Turkey**, so I sourced an **AT42QT1011**, adapted the circuit around the available component, and produced the PCB in-house.
 

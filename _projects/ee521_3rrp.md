@@ -16,7 +16,7 @@ img: /assets/img/3rrp/rrp_systemImage2.png
 ## 1. Overview & Motivation
 
 The **3-RRP planar parallel manipulator** offers high stiffness and full planar dexterity using three _revolute–revolute–prismatic_ legs.  
-Between **Oct 2024 – Jan 2025** (EE 521 · _Kinematics & Dynamics of Machines_, Sabancı University) I performed an end-to-end analysis to
+From **October 2024 to January 2025** (EE 521 · _Kinematics & Dynamics of Machines_, Sabancı University) I performed an end-to-end analysis to
 
 - derive **closed-form forward & inverse kinematics**,
 - map the **largest symmetric workspace** and its **Global Isotropy Index (GII)**,

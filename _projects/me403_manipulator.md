@@ -3,7 +3,7 @@ layout: page
 title: "2-DOF Manipulator — Model-Based Real-Time Control"
 collection: projects
 importance: 3
-description: "MATLAB/Simulink and TI C2000 control stack: computed-torque, PD with gravity compensation, and joint/task-space transforms for millimetre-level trajectory tracking on a 5-link planar robot in real time."
+description: "MATLAB/Simulink and TI C2000 control stack: computed-torque, PD with gravity compensation, and joint/task-space transforms for real-time trajectory tracking on a 5-link planar robot."
 permalink: /projects/2dof_manipulator/
 date: 2024-05-31
 category: Course Projects
@@ -16,8 +16,8 @@ img: /assets/img/403project/403_project.jpeg
 This solo course project—completed for **ME403 — Introduction to Robotics (Spring 2024, Sabancı University)**—developed a **model-based real-time controller** for a **planar 2-DOF, 5-link manipulator**.  
 Key goals:
 
-- Achieve **sub-millimetre end-effector accuracy** on dynamic paths
-- Bridge **simulation (SIL)** and **embedded deployment (HIL)** seamlessly
+- Work toward **tight end-effector tracking** on dynamic paths (sub-millimetre target)
+- Move the same controller from **simulation (SIL)** onto the **embedded board (HIL)**
 - Provide a **re-usable MATLAB/Simulink template** for undergraduate robotics labs
 
 <br>

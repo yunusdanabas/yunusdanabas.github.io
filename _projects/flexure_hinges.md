@@ -4,10 +4,9 @@ title: "TUM MIRMI — Crossed-Flexure Pivot Study — Process-Driven Modeling & 
 collection: projects
 importance: 2
 description: >
-  Process-focused study of crossed-flexure (cross-spring) pivots as compliant stages for
-  force–torque sensing: literature grounding (parasitic center-shift, lateral loading),
-  dimensionless modeling, Newton–Raphson MATLAB solver, CAD to prototype iterations, and
-  vision-based deformation tracking. Conducted at TUM-MIRMI under Mehmet Can Yıldırım and Prof. Sami Haddadin.
+  TUM MIRMI internship study of crossed-flexure pivots as compliant stages for force–torque
+  sensing: a dimensionless model with a MATLAB solver, CAD-to-prototype iterations, and a
+  vision-based check of how the hinge deforms. Supervised by Mehmet Can Yıldırım and Prof. Sami Haddadin.
 permalink: /projects/flexure_hinge_torque_sensor/
 date: 2024-10-08
 category: Research Projects
@@ -294,13 +293,13 @@ To support repeatable experiments beyond camera-based curves, the project docume
 <div class="row mt-4">
   <div class="col-sm-6 text-center">
     {% include figure.liquid
-       path="assets/img/flexure_hinge/InstalledStrainGauge.JPG"
+       path="assets/img/flexure_hinge/installed_strain_gauge.jpg"
        title="Gauge bonded and wired on the flexure."
        class="img-fluid rounded z-depth-1" %}
   </div>
   <div class="col-sm-6 text-center">
     {% include figure.liquid
-       path="assets/img/flexure_hinge/Strain Gauge Manual All Kit.JPG"
+       path="assets/img/flexure_hinge/strain_gauge_manual_kit.jpg"
        title="Reference material used during the installation workflow."
        class="img-fluid rounded z-depth-1" %}
   </div>

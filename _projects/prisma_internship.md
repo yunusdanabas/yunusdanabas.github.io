@@ -27,7 +27,7 @@ author: Yunus Emre Danabaş
 
 ## 1. Introduction and Project Goal
 
-This report presents the design rationale, system architecture, and simulation plan for a posture-capable suspension system on a compact lunar micro-rover. This work builds directly on a prior literature survey that identified a critical gap between the simple reliability of passive rover suspensions and the prohibitive complexity of fully actuated systems. The core design philosophy is to merge the best of both worlds: leveraging the proven stability of **passive terrain conformity** while adding **targeted, selective actuation** to enable new mission capabilities.
+This report presents the design rationale, system architecture, and simulation plan for a posture-capable suspension system on a compact lunar micro-rover. This work builds directly on a prior literature survey that identified a critical gap between the simple reliability of passive rover suspensions and the prohibitive complexity of fully actuated systems. The core design idea is to combine the strengths of both: leveraging the proven stability of **passive terrain conformity** while adding **targeted, selective actuation** to enable new mission capabilities.
 
 ### The Engineering Problem: The Need for Posture Authority
 
@@ -61,7 +61,7 @@ This approach is enabled by the choice of a **self-locking linear actuator**, wh
 
 ## 2. Design Rationale and Technology Survey
 
-Choosing a mobility system for a compact lunar rover is a critical design decision that requires balancing off-road performance against mechanical complexity, power consumption, and overall reliability. This section surveys existing rover suspension designs to justify the system chosen for this project. The analysis examines the spectrum of technologies, from simple, reliable passive systems to complex, fully actuated ones, to identify an optimal architecture that combines the natural terrain-following ability of passive designs with the targeted control needed for mission success.
+Choosing a mobility system for a compact lunar rover is a critical design decision that requires balancing off-road performance against mechanical complexity, power consumption, and overall reliability. This section surveys existing rover suspension designs to justify the system chosen for this project. The analysis examines the spectrum of technologies, from simple, reliable passive systems to complex, fully actuated ones, to identify a suitable architecture that combines the natural terrain-following ability of passive designs with the targeted control needed for mission success.
 
 ### 2.1 Passive Systems (The Heritage Baseline)
 
@@ -89,7 +89,7 @@ At the other end of the spectrum are fully actuated systems that provide the hig
 
 ### 2.3 The Selected Approach: Per-Side Actuation
 
-The optimal solution for this project lies between the two extremes. A **per-side actuated suspension** provides the necessary posture authority for the mission without incurring the penalties of a fully actuated system. By adding just one actuator per side while retaining a passive differential for pitch, the design achieves a "best of both worlds" capability. This philosophy of **selective actuation** allows for targeted control over heave and roll, which is essential for science and safety, while preserving the predictable passive behavior that makes rocker-style systems so reliable.
+The approach I settled on for this project sits between the two extremes. A **per-side actuated suspension** provides the necessary posture authority for the mission without incurring the penalties of a fully actuated system. By adding just one actuator per side while retaining a passive differential for pitch, the design aims to keep most of the benefits of both approaches. This philosophy of **selective actuation** allows for targeted control over heave and roll, which is essential for science and safety, while preserving the predictable passive behavior that makes rocker-style systems so reliable.
 
 <div class="text-center" style="max-width: 65%; margin: 0 auto 1.5rem auto;">
 {% include figure.liquid
@@ -213,7 +213,7 @@ The validation of the rover's unique kinematics will be performed in the Gazebo 
 
 #### CAD-First URDF/Xacro Pipeline
 
-To ensure the simulated model is a perfect representation of the mechanical design, a strict **CAD-first workflow** is used. The rover model, including all link dimensions, masses, inertias, and joint limits, is defined in SolidWorks. It is then exported to a URDF/Xacro file, which serves as the single source of truth for the simulation. This prevents inconsistencies between the mechanical design and the simulated robot.
+To keep the simulated model tied to the mechanical design, a strict **CAD-first workflow** is used. The rover model, including all link dimensions, masses, inertias, and joint limits, is defined in SolidWorks. It is then exported to a URDF/Xacro file, which serves as the single source of truth for the simulation. This prevents inconsistencies between the mechanical design and the simulated robot.
 
 #### Custom Plugin for Passive Differential
 
@@ -285,7 +285,7 @@ This report has established a complete and well-justified pathway for the develo
 
 The primary achievement of this work is the creation of a comprehensive, simulation-ready engineering plan. The key contributions are threefold:
 
-1. **A Justified Design Rationale:** A rigorous comparative analysis of existing rover architectures has been presented, definitively justifying the selection of the per-side actuation concept as the optimal middle ground between passive and fully actuated systems.
+1. **A Justified Design Rationale:** A comparative analysis of existing rover architectures has been presented, motivating the selection of the per-side actuation concept as a practical middle ground between passive and fully actuated systems.
 2. **A Detailed System Architecture:** A complete mechanical and operational architecture has been defined. This includes the selection of a self-locking leadscrew mechanism for zero-power hold, a multi-layer dust mitigation strategy, and a set of quantitative performance targets to guide development.
 3. **A Clear Implementation and Validation Plan:** A full plan for implementing the system in a ROS 2 and Gazebo environment has been laid out, complete with a control strategy, a custom simulation plugin, a formal navigation interface, and a rigorous validation matrix to test the design against its requirements.
 

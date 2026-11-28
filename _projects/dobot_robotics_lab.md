@@ -7,7 +7,7 @@ description: >
   An open (Apache-2.0) robotics teaching package built for ME403 Introduction to Robotics: four
   progressive labs — forward kinematics, Jacobian/inverse kinematics, path planning, and image-based
   visual servoing — on a simulation-first stack that runs the Dobot Magician and MG400 with no
-  hardware attached. 138 tests pass in 17 seconds on a laptop with no robot in the room.
+  hardware attached, backed by 138 automated tests.
 permalink: /projects/dobot_robotics_lab/
 date: 2026-07-03
 category: Teaching & Open Source
@@ -36,7 +36,7 @@ img: /assets/img/dobot_robotics_lab/thumbnail.png
 ## 1. Overview
 
 **[dobot-robotics-lab](https://github.com/yunusdanabas/dobot-robotics-lab)** is an open robotics teaching
-package that I maintain for **ME403 — Introduction to Robotics** at Sabancı University, released publicly
+package that I built for **ME403 — Introduction to Robotics** at Sabancı University during my teaching assistantship there (2024–2026), released publicly
 under **Apache-2.0**.
 
 It gives a student everything needed to go from a bare Python install to a working robot controller:
@@ -114,7 +114,7 @@ The package supports two arms that have almost nothing in common at the transpor
 shared session and motion API in front of both — with the genuine asymmetries (Magician-only tool
 offsets, MG400-only networking) documented per lab rather than papered over.
 
-|       | **Dobot Magician**                           | **Dobot MG400**                                   |
+| Spec  | **Dobot Magician**                           | **Dobot MG400**                                   |
 | ----- | -------------------------------------------- | ------------------------------------------------- |
 | Link  | USB-serial                                   | TCP/IP (Ethernet)                                 |
 | Reach | 320 mm                                       | 440 mm                                            |

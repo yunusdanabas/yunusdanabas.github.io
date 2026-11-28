@@ -3,9 +3,9 @@
     "name": "Yunus Emre Danabaş",
     "label": "PhD Student, Electrical Engineering (UT Dallas) · B.Sc. Mechatronics (2025) · B.Sc. Electronics (2026)",
     "image": "",
-    "email": "yunusdanabas@sabanciuniv.edu",
+    "email": "yunus.danaba@utdallas.edu",
     "url": "https://yunusemredanabas.com",
-    "summary": "Ph.D. student in Electrical Engineering at The University of Texas at Dallas, researching control systems as a Research Assistant under Prof. Aykut Cihan Satıcı. Background: a double B.Sc. from Sabancı University — Mechatronics (2025, graduated 1st in department) and Electronics (2026, graduated 2nd in department). Hands-on across modeling, control, embedded sensing, and ROS-based software, with a focus on robust, end-to-end systems.",
+    "summary": "Ph.D. student in Electrical Engineering at The University of Texas at Dallas, working as a Research Assistant with Assoc. Prof. Aykut C. Satici in the Robot Control Lab on control systems and robotics, with a growing interest in agentic robotics. Background: a double B.Sc. from Sabancı University — Mechatronics (2025, graduated 1st in department) and Electronics (2026, graduated 2nd in department). Hands-on across modeling, control, embedded sensing, and ROS-based software, with a focus on robust, end-to-end systems.",
     "location": {
       "address": "Richardson, TX, USA",
       "postalCode": "",
@@ -35,8 +35,8 @@
       "studyType": "Ph.D.",
       "startDate": "2026-08",
       "highlights": [
-        "Research Area: Control Systems and Robotics; Advisor: Prof. Aykut Cihan Satıcı",
-        "Research Assistant (0.5 FTE) — fully funded via Research Assistantship (stipend + tuition scholarship)"
+        "Research Area: Control Systems and Robotics, with a growing interest in agentic robotics",
+        "Advisor: Assoc. Prof. Aykut C. Satici, Robot Control Lab; Graduate Research Assistant (fully funded: stipend and tuition)"
       ],
       "courses": []
     },
@@ -70,18 +70,16 @@
   ],
   "work": [
     {
-      "name": "As Robotics (COMAU Turkey)",
+      "name": "AS Robotics (COMAU Turkey)",
       "position": "Part-time Robotics Engineer; Technical Lead, EVKA Wireless TÜBİTAK Project",
       "url": "https://www.asmetal.com.tr/en/products/robotics-and-automation/",
       "location": "Istanbul, Turkey",
       "startDate": "2025-10",
       "endDate": "2026-07",
       "highlights": [
-        "Led the technical development of EVKA Wireless / EVKA 2.0, a TÜBİTAK-backed wireless tele-imitation system for industrial robot programming with COMAU robots.",
-        "Architected the embedded-to-ROS pipeline using ESP32-based sensing, dual-IMU/UWB positioning concepts, micro-ROS over WiFi, ROS 2 visualization, and PDL2-oriented robot path generation.",
-        "Developed EVKA Position as a separate encoder-based 3D positioning platform, converting rotary and draw-wire encoder data into Cartesian coordinates with calibration, filtering, dashboard, and TCP/WebSocket/serial interfaces.",
-        "Designed and fabricated capacitive grip/touch sensor PCBs using KiCad and LPKF, including AT42QT1011-based capacitive sensing hardware for industrial gripper applications.",
-        "Built C++/Python integration and testing tools while gaining hands-on experience with COMAU robot operation, PDL2 programming, and controller-level workflows."
+        "Led technical development of EVKA Wireless / EVKA 2.0, a TÜBİTAK-backed wireless tele-imitation system for programming COMAU industrial robots; architected the embedded-to-ROS pipeline (ESP32 sensing, micro-ROS over WiFi, ROS 2 visualization, PDL2-oriented path generation).",
+        "Developed EVKA Position, an encoder-based 3D positioning platform (rotary and draw-wire encoders to Cartesian coordinates) with calibration, filtering, and TCP/WebSocket/serial interfaces.",
+        "Designed and fabricated AT42QT1011-based capacitive grip/touch sensor PCBs (KiCad, LPKF) for industrial grippers; built C++/Python test tools for COMAU PDL2 and controller workflows."
       ],
       "summary": "Technical lead for EVKA Wireless / EVKA 2.0, a TÜBİTAK-backed wireless tele-imitation system for COMAU industrial robot programming."
     },
@@ -102,7 +100,8 @@
         "Initiated ROS 2 + Gazebo simulation pipeline (CAD to URDF/Xacro; ros2_control; posture presets) and handed off Gazebo C++ plugin development for passive differential emulation.",
         "Synthesized design guidelines from lunar rover and mobile robotics literature; integrated self-locking linear actuators per side."
       ],
-      "location": "Napoli, Italy"
+      "location": "Naples, Italy",
+      "summary": "Supervised by Prof. Vincenzo Lippiello and Prof. Bruno Siciliano."
     },
     {
       "name": "Munich Institute of Robotics and Machine Intelligence (TUM MIRMI)",
@@ -121,18 +120,19 @@
         }
       ],
       "highlights": [
-        "Investigated crossed-flexure hinge architectures to decouple force and moment measurements in robotic 6-DoF force-torque sensors, enabling higher moment capacity without sacrificing force resolution.",
-        "Developed a parametric MATLAB simulation pipeline based on Wittrick's crossed-strip flexure theory to rapidly explore hinge geometries, loading scenarios, and deformation characteristics.",
-        "Fabricated physical prototypes using SolidWorks for CAD design and implemented precise instrumentation with strain gauges; created a detailed installation and testing manual.",
-        "Validated deformation models experimentally using a custom computer-vision pipeline (edge detection, RANSAC curve fitting), ensuring consistency between analytical predictions and real-world data.",
-        "Created a Gazebo digital twin for flexure-stage integration, enabling pre-hardware controller tuning and stability assessment."
+        "Investigated crossed-flexure hinge architectures for 6-DoF force-torque sensing, quantifying moment-capacity vs. force-sensitivity trade-offs.",
+        "Developed a parametric MATLAB simulation pipeline based on Wittrick's crossed-strip flexure theory to explore hinge geometries, loading scenarios, and deformation characteristics.",
+        "Designed prototypes in SolidWorks, fabricated them with strain-gauge instrumentation, and wrote an installation and testing manual.",
+        "Compared predicted and observed hinge deformation with a custom computer-vision pipeline (edge detection, RANSAC curve fitting) as a fast feedback loop during design iteration.",
+        "Built a ROS Noetic/Gazebo package of a Franka Panda on a custom base for pre-hardware controller testing."
       ],
-      "location": "Munich, Germany"
+      "location": "Munich, Germany",
+      "summary": "Supervised by M.Sc. Mehmet Can Yıldırım and Prof. Sami Haddadin."
     },
     {
       "name": "TÜBİTAK BİLGEM",
       "position": "Robotics Engineering Intern",
-      "url": "https://www.tubitak.gov.tr/",
+      "url": "https://bilgem.tubitak.gov.tr/",
       "startDate": "2023-09",
       "endDate": "2023-10",
       "projectUrls": [
@@ -164,7 +164,7 @@
     {
       "name": "TÜBİTAK BİLGEM",
       "position": "Embedded Systems Intern",
-      "url": "https://www.tubitak.gov.tr/",
+      "url": "https://bilgem.tubitak.gov.tr/",
       "startDate": "2023-01",
       "endDate": "2023-02",
       "highlights": [
@@ -174,6 +174,21 @@
     }
   ],
   "teaching": [
+    {
+      "name": "The University of Texas at Dallas",
+      "position": "Teaching Assistant (Lab Mentor)",
+      "url": "https://www.utdallas.edu/",
+      "location": "Richardson, TX",
+      "startDate": "2026-08",
+      "instructors": [
+        {
+          "name": "Assoc. Prof. Aykut C. Satici",
+          "url": "https://symplectomorphism.github.io/"
+        }
+      ],
+      "courses": ["RIDE: Robotics Research, Inquiry & Design Experience (ECS 1192/2192/4392)"],
+      "highlights": ["Mentor an undergraduate team building TurtleBot 4 navigation with ROS 2 Jazzy and Nav2."]
+    },
     {
       "name": "Sabancı University",
       "position": "Teaching Assistant",
@@ -196,48 +211,17 @@
         }
       ],
       "courses": ["ME312 Analysis and Synthesis of Mechanisms", "ME403 Introduction to Robotics", "ME304 Motion Control Systems"],
-      "highlights": ["Led labs/recitations, held weekly office hours, and supervised course projects for 15+ students per semester."],
+      "highlights": [
+        "Led labs/recitations, held weekly office hours, and supervised course projects for 15+ students per semester.",
+        "Built Dobot Robotics Lab, an open-source (Apache-2.0) ME403 teaching package of four simulation-first labs for the Dobot Magician and MG400."
+      ],
       "summary": "Teaching assistant for ME312, ME403, and ME304; labs, recitations, and project supervision."
-    }
-  ],
-  "skills": [
-    {
-      "name": "CAD & Fabrication",
-      "keywords": ["SolidWorks (CSWA)", "Onshape", "Fusion 360", "FDM 3D printing"]
-    },
-    {
-      "name": "Robotics Stack",
-      "keywords": ["ROS 1/2", "micro-ROS", "URDF/Xacro", "Gazebo", "ros2_control", "MoveIt/MoveIt2", "Navigation2"]
-    },
-    {
-      "name": "Modeling & Control",
-      "keywords": ["MATLAB/Simulink", "Autolev"]
-    },
-    {
-      "name": "Learning & Simulation",
-      "keywords": ["JAX (Equinox, Optax, Diffrax)", "MuJoCo", "Brax", "RL (BC, PPO)"]
-    },
-    {
-      "name": "Perception",
-      "keywords": ["OpenCV", "MediaPipe", "ArUco", "RealSense SDK"]
-    },
-    {
-      "name": "Programming",
-      "keywords": ["Python", "C/C++", "MATLAB", "Assembly"]
-    },
-    {
-      "name": "Embedded & Electronics",
-      "keywords": ["Arduino", "ESP32", "Verilog", "LTspice", "PCB design (KiCad)", "PCB prototyping/production (LPKF S63)"]
-    },
-    {
-      "name": "Tools & DevOps",
-      "keywords": ["Git", "Docker", "Linux"]
     }
   ],
   "projects": [
     {
       "name": "Passive Walker RL Pipeline",
-      "summary": "Graduation project: three-stage curriculum (FSM seeding ➜ Behaviour Cloning ➜ PPO) that trains a passive-dynamic biped to achieve stable downhill gait in fewer than 10⁶ steps. MuJoCo supplies fidelity; Brax delivers >1M env-steps/s for GPU-parallel sweeps. Supervised by Prof. Volkan Patoğlu and Dr. Aykut Cihan Satici.",
+      "summary": "Graduation project: three-stage curriculum (FSM seeding ➜ Behaviour Cloning ➜ PPO) that trains a passive-dynamic biped to achieve stable downhill gait in fewer than 10⁶ steps. MuJoCo supplies fidelity; Brax delivers >1M env-steps/s on one RTX 4060 Ti for GPU-parallel sweeps. Supervised by Prof. Volkan Patoğlu and Assoc. Prof. Aykut C. Satici.",
       "highlights": [
         "Finite-state expert generates ~30k demos in 30 s; BC yields walk-from-boot policy; PPO reaches steady gait in 10⁵ steps (5× faster than scratch)",
         "Implemented JAX + Equinox + Optax stack; 1M-param policy; reproducible hash-named artefacts and one-command replay",
@@ -285,51 +269,32 @@
     },
     {
       "name": "Cart-Pole Swing-Up Control (JAX & MuJoCo)",
-      "summary": "Hybrid control combining neural energy shaping with classical LQR for cart-pole swing-up. End-to-end differentiable training in JAX (Equinox/Diffrax); real-time deployment at 1 kHz in MuJoCo 3.x. Supervised by Dr. Aykut Cihan Satici.",
+      "summary": "Hybrid control combining neural energy shaping with classical LQR for cart-pole swing-up. End-to-end differentiable training in JAX (Equinox/Diffrax); real-time runs at 1 kHz in MuJoCo 3.x. Supervised by Assoc. Prof. Aykut C. Satici.",
       "highlights": [
-        "Neural energy shaping for robust swing-up from arbitrary initial conditions; LQR for stabilization around upright",
-        "98% success rate across disturbance profiles; ~1.9 s swing-up time; <5 min CPU training with analytical gradients",
-        "Implemented in JAX/Equinox/Diffrax; validated robustness across pose and velocity distributions"
+        "Neural energy shaping for robust swing-up from a wide range of initial conditions; LQR for stabilization around upright",
+        "98% success rate on the tested initial conditions; ~1.9 s swing-up time; <5 min CPU training with analytical gradients",
+        "Implemented in JAX/Equinox/Diffrax; tested across pose and velocity distributions"
       ],
       "startDate": "2024-10",
       "endDate": "2025-01",
       "url": "/projects/mujoco_cartpole/"
     },
     {
-      "name": "Robotic Item Placement on Cluttered Desks (Baxter)",
-      "summary": "Group project (Prof. Volkan Patoğlu, Prof. Esra Erdem): Bayesian optimization with transfer learning for sequential, collision-free object placement on cluttered surfaces. I ported Baxter SDK to ROS Noetic (Python 3) and repaired MoveIt and Gazebo pipeline for sim-to-robot deployment.",
+      "name": "Baxter Research Robot Software (ROS Noetic & ROS 2 Jazzy)",
+      "summary": "Two Baxter software stacks: a ROS Noetic/Python 3 port of the legacy SDK, first used in a group project (Prof. Volkan Patoğlu, Prof. Esra Erdem) on Bayesian optimization with transfer learning for collision-free placement on cluttered desks, and a simulation-first ROS 2 Jazzy stack.",
       "highlights": [
-        "Updated core interface, enable/disable, tuck/untuck, cameras, example scripts; Gazebo stack for pre-hardware testing",
-        "Same stack on sim and hardware enables develop-in-Gazebo, deploy-on-Baxter workflow with minimal changes",
-        "Demonstrated clutter-aware placement policies; MoveIt for motion planning in both settings"
+        "Ported the Baxter SDK to ROS Noetic (Python 3), repairing MoveIt integration and the Gazebo pipeline; Docker/Compose setup for reproducible use",
+        "Built a ROS 2 Jazzy stack with Gazebo Harmonic, ros2_control, and MoveIt 2; validated in simulation, with the hardware bridge still experimental"
       ],
       "startDate": "2023-01",
-      "endDate": "2024-01",
+      "endDate": "2026-08",
       "url": "/projects/baxter/"
     }
   ],
   "awards": [
     {
-      "title": "Extracurricular Student Activities Leadership Award",
-      "date": "2023, 2024",
-      "awarder": "Sabancı University",
-      "url": ""
-    },
-    {
-      "title": "Merit-Based Full Tuition Scholarship",
-      "date": "2020–2025",
-      "awarder": "Sabancı University",
-      "url": ""
-    },
-    {
-      "title": "Graduated 1st in Mechatronics Engineering Department",
+      "title": "Graduated 1st in the Mechatronics Engineering Department",
       "date": "2025",
-      "awarder": "Sabancı University",
-      "url": ""
-    },
-    {
-      "title": "Dean's High Honor",
-      "date": "2020–2025",
       "awarder": "Sabancı University",
       "url": ""
     },
@@ -338,6 +303,58 @@
       "date": "2026",
       "awarder": "Sabancı University",
       "url": ""
+    },
+    {
+      "title": "Merit-Based Full Tuition Scholarship",
+      "date": "2020–2026",
+      "awarder": "Sabancı University",
+      "url": ""
+    },
+    {
+      "title": "Dean's High Honor",
+      "date": "2020–2026",
+      "awarder": "Sabancı University",
+      "url": ""
+    },
+    {
+      "title": "Extracurricular Student Activities Leadership Award",
+      "date": "2023, 2024",
+      "awarder": "Sabancı University",
+      "url": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "CAD & Fabrication",
+      "keywords": ["SolidWorks (CSWA)", "Onshape", "Fusion 360", "FDM 3D printing"]
+    },
+    {
+      "name": "Robotics Stack",
+      "keywords": ["ROS 1/2", "micro-ROS", "URDF/Xacro", "Gazebo", "ros2_control", "MoveIt/MoveIt2", "Navigation2"]
+    },
+    {
+      "name": "Modeling & Control",
+      "keywords": ["MATLAB/Simulink", "Autolev"]
+    },
+    {
+      "name": "Learning & Simulation",
+      "keywords": ["JAX (Equinox, Optax, Diffrax)", "MuJoCo", "Brax", "RL (BC, PPO)"]
+    },
+    {
+      "name": "Perception",
+      "keywords": ["OpenCV", "MediaPipe", "ArUco", "RealSense SDK"]
+    },
+    {
+      "name": "Programming",
+      "keywords": ["Python", "C/C++", "MATLAB", "Assembly"]
+    },
+    {
+      "name": "Embedded & Electronics",
+      "keywords": ["Arduino", "ESP32", "Verilog", "LTspice", "PCB design (KiCad)", "PCB prototyping/production (LPKF S63)"]
+    },
+    {
+      "name": "Tools & DevOps",
+      "keywords": ["Git", "Docker", "Linux"]
     }
   ],
   "certificates": [
@@ -389,7 +406,8 @@
       "location": "Istanbul, Turkey",
       "startDate": "2022-09",
       "endDate": "2024-06",
-      "summary": "Managed chapter budgets, sponsorship funds, and financial reports in coordination with global SIAM headquarters. Organized seminars, reading groups, and on-campus mathematics competitions to boost student engagement."
+      "summary": "Managed chapter budgets, sponsorship funds, and financial reports in coordination with global SIAM headquarters. Organized seminars, reading groups, and on-campus mathematics competitions to boost student engagement.",
+      "url": "https://www.siam.org"
     },
     {
       "organization": "Sabancı IEEE Student Chapter",
@@ -397,21 +415,14 @@
       "location": "Istanbul, Turkey",
       "startDate": "2022-09",
       "endDate": "2024-09",
-      "summary": "Responsible board member overseeing SURover team operations, maintaining the leadership structure, and ensuring project continuity within the chapter."
-    },
-    {
-      "organization": "Civic Involvement Projects",
-      "position": "Volunteer Narrator",
-      "location": "Istanbul, Turkey",
-      "startDate": "2021-04",
-      "endDate": "2021-06",
-      "summary": "Recorded and edited audiobooks for visually impaired individuals, expanding the accessibility of educational and literary resources."
+      "summary": "Responsible board member overseeing SURover team operations, maintaining the leadership structure, and ensuring project continuity within the chapter.",
+      "url": "https://www.ieeesabanci.org/"
     }
   ],
   "interests": [
     {
       "name": "Robotics",
-      "keywords": ["Control Systems", "Embedded Systems", "Simulation", "Automation"]
+      "keywords": ["Control Systems", "Embedded Systems", "Simulation", "Automation", "Agentic Robotics (emerging interest)"]
     },
     {
       "name": "Machine Learning",

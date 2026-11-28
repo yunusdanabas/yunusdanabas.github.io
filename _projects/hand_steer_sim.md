@@ -13,7 +13,7 @@ permalink: /projects/hand_steer_sim/
 date: 2025-05-31
 category: Course Projects
 tags: [robotics, computer-vision, HRI, ROS, Gazebo, MediaPipe, TensorFlow-Lite, Docker]
-img: /assets/img/hand_steer_sim/recorder_gui.png
+img: /assets/img/hand_steer_sim/recorder_gui_thumb.jpg
 ---
 
 <p>
@@ -44,14 +44,14 @@ Two control modes are supported:
 - **Static (discrete) mode**: single-frame hand signs are translated into incremental `Twist` updates (forward/back, turning, stop).
 - **Steering mode**: a "hands-on-wheel" pose enables dynamic steering gestures, while static gestures control speed.
 
-It combines **MediaPipe hand tracking** with lightweight neural models to recognize both **static commands** (e.g., _Stop_, _Speed Up_) and **steering gestures** (e.g., _Turn Left_). Outputs are published to `/cmd_vel` for use in **Gazebo or real robots**.
+It combines **MediaPipe hand tracking** with lightweight neural models to recognize both **static commands** (e.g., _Stop_, _Speed Up_) and **steering gestures** (e.g., _Turn Left_). Outputs are published as standard `Twist` commands on `/cmd_vel`; the demos on this page run in **Gazebo**.
 
-This project was developed as a **solo capstone for EE417: Computer Vision** at **Sabancı University (Spring 2025)** with the goal of making robot teleop:
+This project was developed as a **solo capstone for EE417: Computer Vision** at **Sabancı University (Spring 2025)** with four goals:
 
-- **Cheaper** – no special hardware
-- **Smarter** – hybrid gesture control
-- **Faster** – 13 ms latency on GPU
-- **Reproducible** – Docker & training notebooks included
+- **Low hardware cost** – a webcam is enough
+- **Two gesture modes in one stack** – discrete hand signs and steering
+- **Short sensing-to-command path** – about 13 ms end-to-end on a GPU
+- **Reproducible setup** – Docker images and training notebooks included
 
 ---
 
@@ -76,7 +76,7 @@ Hand-Steer Sim is structured as a **modular ROS Noetic pipeline**, with each maj
      `Turn Left`, `Turn Right`, `Forward`
 4. **Gesture Fusion** – Steering gestures only apply when _Holding Wheel_ is detected
 5. **ROS Mapping** – Translates gestures into `geometry_msgs/Twist` velocity commands
-6. **Actuation** – Commands sent to Gazebo or a real robot (default topic: `/robot_diff_drive_controller/cmd_vel`)
+6. **Actuation** – Commands sent to the simulated robot in Gazebo, or to any robot that subscribes to the same topic (default topic: `/robot_diff_drive_controller/cmd_vel`)
 
 {% include figure.liquid
   path="assets/img/hand_steer_sim/detailed_system_diagram2.png"
@@ -253,13 +253,17 @@ docker run -it --rm --gpus all \
 
 ### Demo Videos
 
-<div align="center">
-  <iframe src="https://drive.google.com/file/d/1TVqnACMAsV_UAXI_ogMS3fXAkhr-mNMN/preview"
-          width="640" height="360" allow="autoplay"></iframe>
+<div class="mx-auto text-center" style="max-width: 640px">
+  <div class="embed-responsive embed-responsive-16by9">
+    <iframe class="embed-responsive-item" src="https://drive.google.com/file/d/1TVqnACMAsV_UAXI_ogMS3fXAkhr-mNMN/preview"
+            title="Hand-Steer Sim: live inference overlay" loading="lazy" allow="autoplay"></iframe>
+  </div>
   <p><em>Live inference overlay with gesture predictions and FPS.</em></p>
   <br/>
-  <iframe src="https://drive.google.com/file/d/1TkqudJsSXfxzetYAVJHKoW3ILWf8vWRE/preview"
-          width="640" height="360" allow="autoplay"></iframe>
+  <div class="embed-responsive embed-responsive-16by9">
+    <iframe class="embed-responsive-item" src="https://drive.google.com/file/d/1TkqudJsSXfxzetYAVJHKoW3ILWf8vWRE/preview"
+            title="Hand-Steer Sim: driving demonstration in Gazebo" loading="lazy" allow="autoplay"></iframe>
+  </div>
   <p><em>Driving demonstration in Gazebo using gestures only.</em></p>
 </div>
 

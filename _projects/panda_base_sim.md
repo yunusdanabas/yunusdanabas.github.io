@@ -4,8 +4,8 @@ title: "TUM MIRMI — Panda-Base Digital Twin — ROS Noetic / Gazebo Package"
 collection: projects
 importance: 3
 description: >
-  ROS Noetic package that provides a Gazebo 11 + RViz digital twin of a Franka Emika Panda mounted on a custom aluminium-profile base.
-  Built as a reusable simulation workspace for URDF/Xacro iteration, controller bring-up, and safe pre-hardware validation. Developed at TUM MIRMI.
+  ROS Noetic package that puts a Franka Emika Panda on a custom aluminium-profile base in Gazebo 11 and RViz,
+  so the model and controllers can be tried before hardware. Developed at TUM MIRMI.
 permalink: /projects/panda_base_sim/
 date: 2024-08-31
 category: Research Projects
