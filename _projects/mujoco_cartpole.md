@@ -13,12 +13,12 @@ img: /assets/img/MuJoCo_CartPole.png
 
 <div class="project-header">
   <p>
-    <a href="https://github.com/yunusdanabas/MuJoCo_CartPole" class="btn btn-outline-primary" role="button" target="_blank">
+    <a href="https://github.com/yunusdanabas/MuJoCo_CartPole" class="btn btn-outline-primary" role="button" target="_blank" rel="noopener noreferrer">
       <i class="fab fa-github"></i> GitHub Repository
     </a>
     &nbsp;
-    <a href="/assets/pdf/ME58006_Project2.pdf" class="btn btn-outline-secondary" role="button" target="_blank">
-      <i class="fas fa-file-pdf"></i> Technical Report
+    <a href="/assets/pdf/ME58006_Project2.pdf" class="btn btn-outline-secondary" role="button" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-file-pdf"></i> Course Report (ME58006)
     </a>
     &nbsp;
     <a href="#quick-start" class="btn btn-outline-info" role="button">
@@ -31,7 +31,7 @@ img: /assets/img/MuJoCo_CartPole.png
 
 ## 1. Overview
 
-**DiffSwing** is a solo project for **ME58006 (graduate course, Sabancı University)**: a hybrid control system that solves the classic cart-pole swing-up problem by combining:
+**DiffSwing** is an individual MuJoCo/JAX implementation building on coursework for **ME58006 (graduate course, Sabancı University)** (the linked ME58006 Project 2 report on differentiable JAX cart-pole controllers was co-authored with Gizem Doğa Filiz). This repository implements a hybrid control system that solves the classic cart-pole swing-up problem by combining:
 
 - **Neural energy shaping** for robust swing-up from a wide range of initial conditions
 - **Classical LQR control** for precise stabilization around the upright position

@@ -256,13 +256,13 @@ docker run -it --rm --gpus all \
 <div class="mx-auto text-center" style="max-width: 640px">
   <div class="embed-responsive embed-responsive-16by9">
     <iframe class="embed-responsive-item" src="https://drive.google.com/file/d/1TVqnACMAsV_UAXI_ogMS3fXAkhr-mNMN/preview"
-            title="Hand-Steer Sim: live inference overlay" loading="lazy" allow="autoplay"></iframe>
+            title="Hand-Steer Sim: live inference overlay" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay"></iframe>
   </div>
   <p><em>Live inference overlay with gesture predictions and FPS.</em></p>
   <br/>
   <div class="embed-responsive embed-responsive-16by9">
     <iframe class="embed-responsive-item" src="https://drive.google.com/file/d/1TkqudJsSXfxzetYAVJHKoW3ILWf8vWRE/preview"
-            title="Hand-Steer Sim: driving demonstration in Gazebo" loading="lazy" allow="autoplay"></iframe>
+            title="Hand-Steer Sim: driving demonstration in Gazebo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay"></iframe>
   </div>
   <p><em>Driving demonstration in Gazebo using gestures only.</em></p>
 </div>

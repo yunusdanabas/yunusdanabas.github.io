@@ -70,7 +70,7 @@ Passive suspension systems are the established foundation for planetary rovers, 
 <div class="text-center" style="max-width: 65%; margin: 0 auto 1.5rem auto;">
 {% include figure.liquid
   path="assets/img/prisma_lunar_rover_internship/PitchAveragingBehaviorWhenSurmountingObstacle_top_and_DifferentialKinematics_bottom.jpg"
-  title="The passive rocker-bogie mechanism. The differential linkage (bottom) ensures that as one rocker goes up, the other goes down, averaging the chassis pitch and keeping all wheels on the ground when surmounting obstacles (top). This provides excellent passive stability but no active posture control."
+  title="The passive rocker-bogie mechanism. The differential linkage (bottom) ensures that as one rocker goes up, the other goes down, averaging the chassis pitch and keeping all wheels on the ground when surmounting obstacles (top). This provides excellent passive stability but no active posture control. Adapted from planetary rover differential-linkage literature."
   class="img-fluid rounded z-depth-1"
 %}
 </div>
@@ -127,7 +127,7 @@ The actuated suspension is a specialized system designed for a specific role wit
 <div class="text-center" style="max-width: 65%; margin: 0 auto 1.5rem auto;">
 {% include figure.liquid
   path="assets/img/prisma_lunar_rover_internship/ARCHES_TeamOfRobotsScenario.jpg"
-  title="The ARCHES space-analogue mission, which demonstrates the effectiveness of a heterogeneous team of robotic assets (flying, driving, manipulating) collaborating on a complex science task. This provides the operational blueprint for our three-rover concept."
+  title="The ARCHES space-analogue mission, which demonstrates the effectiveness of a heterogeneous team of robotic assets (flying, driving, manipulating) collaborating on a complex science task. This provides the operational blueprint for our three-rover concept. From DLR ARCHES mission overview."
   class="img-fluid rounded z-depth-1"
 %}
 </div>
@@ -226,7 +226,7 @@ A key feature of the design is the passive mechanical differential that averages
 <div class="text-center" style="max-width: 65%; margin: 0 auto 1.5rem auto;">
 {% include figure.liquid
   path="assets/img/prisma_lunar_rover_internship/LRU_KinematicSideAndTopView.jpg"
-  title="Kinematic diagram of a rover with a passive differential linkage (center). The custom Gazebo plugin is designed to numerically emulate the mechanical constraints imposed by this physical linkage, which is critical for achieving a realistic simulation of the rover's passive pitch-averaging behavior."
+  title="Kinematic diagram of a rover with a passive differential linkage (center). The custom Gazebo plugin is designed to numerically emulate the mechanical constraints imposed by this physical linkage, which is critical for achieving a realistic simulation of the rover's passive pitch-averaging behavior. From DLR Lightweight Rover Unit (LRU) documentation."
   class="img-fluid rounded z-depth-1"
 %}
 </div>
