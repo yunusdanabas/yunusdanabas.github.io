@@ -3,11 +3,11 @@ layout: page
 title: Projects
 permalink: /projects/
 description: >
-  A curated collection of my work—from Research initiatives to course-based assignments.
+  A curated collection of my work, from research and internships to course projects.
   Click on any card for full details.
 nav: true
 nav_order: 3
-display_categories: ["Teaching & Open Source", "Research Projects", "Course Projects"]
+display_categories: ["Research Projects", "Teaching & Open Source", "Course Projects"]
 ---
 
 <div class="projects">
@@ -24,30 +24,28 @@ Iterate over the requested categories in order
 {% assign cat_projects = site.projects | where: "category", category %}
 {% assign sorted_projects = cat_projects | sort: "importance" %}
 
-  <div class="row g-4">
+  <div class="row">
   {% for project in sorted_projects %}
-    <div class="col-md-12 col-lg-6 d-flex">
+    <div class="col-md-12 col-lg-6 d-flex mb-4">
 
       {%- assign img_src = project.img -%}
-      <div class="card shadow-sm flex-fill">
+      <div class="card flex-fill">
 
-        <a href="{{ project.url }}" class="stretched-link">
-          <img src="{{ img_src }}"
-               class="card-img-top img-fluid"
-               alt="{{ project.title }} thumbnail"
-               style="height:260px; object-fit:cover;">
-        </a>
+        <img src="{{ img_src | relative_url }}"
+             class="card-img-top img-fluid project-thumb"
+             alt="{{ project.title }} thumbnail"
+             loading="lazy">
 
         <div class="card-body">
 
-          <h4 class="card-title mb-2">
-            <a href="{{ project.url }}" class="text-decoration-none">
+          <h3 class="card-title h4 mb-2">
+            <a href="{{ project.url | relative_url }}" class="stretched-link text-decoration-none">
               {{ project.title }}
             </a>
-          </h4>
+          </h3>
 
           {%- comment -%}
-            Prefer explicit summary; otherwise truncate description to ~30 words for a richer blurb.
+            Prefer explicit summary; otherwise truncate description to ~60 words.
           {%- endcomment -%}
           {% assign blurb = project.summary | default: project.description %}
           {% if blurb %}
@@ -58,7 +56,7 @@ Iterate over the requested categories in order
 
           {% if project.tags %}
             {% for t in project.tags limit:5 %}
-              <span class="badge bg-light text-dark me-1">{{ t }}</span>
+              <span class="badge badge-light text-dark mr-1">{{ t }}</span>
             {% endfor %}
           {% endif %}
 

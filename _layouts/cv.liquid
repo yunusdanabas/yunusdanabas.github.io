@@ -31,7 +31,7 @@ layout: default
         {% for entry in site.data.cv %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
+            <h2 class="card-title h3 font-weight-medium">{{ entry.title }}</h2>
             <div>
               {% if entry.type == 'list' %}
                 {% include cv/list.liquid %}
@@ -89,7 +89,7 @@ layout: default
           {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">
+            <h2 class="card-title h3 font-weight-medium">
               {% if data[0] == 'work' %}
                 Research & Engineering Experience
               {% elsif data[0] == 'teaching' %}
@@ -97,7 +97,7 @@ layout: default
               {% else %}
                 {{ data[0] | capitalize }}
               {% endif %}
-            </h3>
+            </h2>
             <div>
               {% case data[0] %}
                 {% when 'basics' %}

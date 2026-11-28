@@ -1,52 +1,59 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
+<div class="post about-page">
+  <header class="post-header about-hero">
+    <div class="row align-items-center">
+      {% if page.profile and page.profile.image %}
+        <div class="col-sm-4 col-md-3">
+          <div class="portrait">
+            {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+            {% capture profile_alt %}Portrait of {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% endcapture %}
+            {%
+              include figure.liquid loading="eager" path=profile_image_path class="img-fluid" sizes="(min-width: 576px) 200px, 160px" alt=profile_alt
+              cache_bust=true
+            %}
+          </div>
+        </div>
       {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+      <div class="col-sm">
+        <h1 class="post-title">
+          {% if site.title == 'blank' %}
+            {{ site.first_name }}
+            {{ site.middle_name }}
+            {{ site.last_name }}
+          {% else %}
+            {{ site.title }}
+          {% endif %}
+        </h1>
+        <p class="desc">{{ page.subtitle }}</p>
+        {% if page.hero_links %}
+          <div class="hero-links">
+            {% for link in page.hero_links %}
+              {% if link.url contains '://' or link.url contains 'mailto:' %}
+                {% assign link_href = link.url %}
+              {% else %}
+                {% assign link_href = link.url | relative_url %}
+              {% endif %}
+              <a class="hero-link{% if forloop.first %} primary{% endif %}" href="{{ link_href }}">{{ link.label }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
   </header>
 
   <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {% capture profile_alt %}Portrait of {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_alt
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
-    {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
+    <div class="about-prose">{{ content }}</div>
 
     <!-- Social -->
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">{% include social.liquid %}</div>
 
-        <div class="contact-note">{{ site.contact_note }}</div>
+        {% if site.contact_note %}
+          <div class="contact-note">{{ site.contact_note }}</div>
+        {% endif %}
       </div>
     {% endif %}
 

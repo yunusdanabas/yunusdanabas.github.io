@@ -30,11 +30,22 @@ $grey-color-dark: #1c1c1d;
 $grey-900: #212529;
 
 $white-color: #ffffff !default;
+
+// Site palette ("Lab"): one blue accent family for light and dark mode
+$lab-accent: #0e4d6c;
+$lab-accent-dark: #8ecae6;
+$lab-text: #16202a;
+$lab-text-muted: #556372;
+$lab-bg-dark: #11161b;
+$lab-card-dark: #182029;
+$lab-text-dark: #e3e9ee;
+$lab-text-muted-dark: #93a1ae;
+$lab-divider-dark: #2a3540;
 $black-color: #000000 !default;
 
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
+$code-bg-color-light: rgba($lab-accent, 0.06);
 $code-bg-color-dark: #2c3237 !default;
 
 // Font awesome location
