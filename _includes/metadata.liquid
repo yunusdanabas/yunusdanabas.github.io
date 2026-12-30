@@ -223,15 +223,35 @@
         "author":
         {
             "@type": "Person",
-            "name": "{{ author_name }}"
+            "@id": "{{ '/' | absolute_url }}#person",
+            "name": "{{ author_name }}",
+            "url": "{{ '/' | absolute_url }}",
+            "jobTitle": "Ph.D. Student and Research Assistant",
+            {% if site.data.socials.email %}"email": {{ site.data.socials.email | jsonify }},{% endif %}
+            {% if sameaslinks.size > 0 %}"sameAs": {{ sameaslinks | jsonify }},{% endif %}
+            "affiliation": [
+                {
+                    "@type": "Organization",
+                    "name": "The University of Texas at Dallas",
+                    "url": "https://www.utdallas.edu/"
+                },
+                {
+                    "@type": "Organization",
+                    "name": "Robot Control Lab",
+                    "url": "https://symplectomorphism.github.io/"
+                }
+            ],
+            "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Sabancı University",
+                "url": "https://www.sabanciuniv.edu/"
+            },
+            "knowsAbout": ["robotics", "control systems", "optimization", "dynamical systems", "autonomous robotic systems", "teleoperation", "haptics", "simulation"]
         },
         "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
         "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
         "description": {{ page.description | default: site.description | strip | jsonify }},
         "headline": {{ page.title | default: site.title | jsonify }},
-        {% if sameaslinks.size > 0 %}
-        "sameAs": {{ sameaslinks | jsonify }},
-        {% endif %}
         "name": "{{ author_name }}",
         "@context": "https://schema.org"
     }

@@ -1,7 +1,6 @@
----
-permalink: /robots.txt
----
 User-agent: *
 Allow: /
 
 Sitemap: https://yunusemredanabas.com/sitemap.xml
+
+# Machine-readable profile: https://yunusemredanabas.com/llms.txt

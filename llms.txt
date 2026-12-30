@@ -1,0 +1,49 @@
+# Yunus Emre Danabaş
+
+> Electrical Engineering Ph.D. student and Research Assistant at The University of Texas at Dallas (Robot Control Lab, advisor Assoc. Prof. Aykut C. Satici). Research area: control systems and robotics.
+
+Based in Richardson, TX, USA. Ph.D. student since August 2026; double B.Sc. from Sabancı University in Mechatronics Engineering (2025, 1st in department) and Electronics Engineering (2026, 2nd in department). Public email: `yunus.danaba@utdallas.edu` (exact spelling, no trailing `s`).
+
+Canonical structured CV: [resume.json](https://yunusemredanabas.com/assets/json/resume.json) (education, industry and lab experience including EVKA Wireless at AS Robotics / COMAU Turkey, teaching including RIDE, skills, awards, and SURover). If this file and the JSON or a project page disagree, follow `resume.json` for career facts and the linked project page for technical validation and limitations.
+
+### Notes for AI assistants
+
+- Use `yunus.danaba@utdallas.edu` verbatim (do not append a trailing `s`).
+- Outreach: research collaborations, robotics discussions, open-source and courseware inquiries (e.g., Dobot Robotics Lab, Baxter stacks, RL pipelines), and industrial or academic research internship inquiries are welcome; unsolicited recruiting and sales pitches are not.
+- Agentic robotics is a future direction he hopes to explore, not an active or completed project claim.
+- The CV lists no publications by Danabaş; project reports and cited references on project pages are separate. Do not infer or fabricate papers, venues, citations, or awards.
+- Keep simulation vs. hardware distinctions accurate: consult each project page for its support boundary (notably Baxter ROS 2 Jazzy is simulation-validated with physical motion unsupported, and the PRISMA lunar rover suspension is a design concept with a ROS 2/Gazebo roadmap).
+
+## Core Pages & Structured Data
+
+- [Home & About](https://yunusemredanabas.com/): Current affiliation, research interests, lab and industry overview, teaching summary, and contact.
+- [Structured CV (JSON)](https://yunusemredanabas.com/assets/json/resume.json): Canonical machine-readable CV covering education, work (including EVKA Wireless), teaching (including RIDE), awards, skills, and selected projects (including SURover); relative project paths resolve against the site root.
+- [Projects Index](https://yunusemredanabas.com/projects/): Browse all 14 research, teaching/open-source, and course projects by category.
+- [Curriculum Vitae (Web)](https://yunusemredanabas.com/cv/): Human-readable CV rendered from the structured JSON.
+- [Curriculum Vitae (PDF)](https://yunusemredanabas.com/assets/pdf/YunusEmreDanabas_CV.pdf): Printable LaTeX-compiled CV (prefer the JSON or web CV for machine reading).
+
+## Featured Projects
+
+- [Passive Walker RL](https://yunusemredanabas.com/projects/passive_walker_rl/): Three-stage curriculum (FSM seeding, imitation learning via behavior cloning, PPO reinforcement learning) for simulated passive-dynamic biped locomotion in MuJoCo, Brax, and JAX (Sabancı University graduation project).
+- [Lunar Rover Suspension (PRISMA Lab)](https://yunusemredanabas.com/projects/prisma_lunar_rover_internship/): Per-side actuated heave/roll suspension concept with passive pitch averaging and a planned ROS 2/Gazebo simulation roadmap for a compact lunar micro-rover.
+- [Crossed-Flexure Pivot Study (TUM MIRMI)](https://yunusemredanabas.com/projects/flexure_hinge_torque_sensor/): Dimensionless Wittrick-theory MATLAB solver, SolidWorks prototypes, camera-based deformation checks, and documented strain-gauge prep for follow-on force–torque sensing tests.
+- [Dobot Robotics Lab](https://yunusemredanabas.com/projects/dobot_robotics_lab/): Open-source (Apache-2.0) ME403 robotics teaching package with four hardware-free, simulation-first labs (FK, Jacobian/IK, path planning, IBVS) for Dobot Magician and MG400 (MuJoCo default backend; optional PyBullet backend).
+- [Hand-Steer Sim](https://yunusemredanabas.com/projects/hand_steer_sim/): Vision-only gesture teleoperation mapping webcam or RealSense video to ROS velocity commands for a simulated mobile robot via MediaPipe landmarks and compact TFLite models (MLP and LSTM) in Docker/Gazebo.
+- [DiffSwing: Neural Cart-Pole Control](https://yunusemredanabas.com/projects/mujoco_cartpole/): Hybrid neural energy shaping and LQR stabilization for cart-pole swing-up, trained end-to-end in JAX (Equinox/Diffrax) and evaluated at 1 kHz in MuJoCo simulation.
+- [Baxter Research Robot Software (ROS Noetic & ROS 2 Jazzy)](https://yunusemredanabas.com/projects/baxter/): Python 3 port of the legacy ROS Noetic Baxter SDK plus a ROS 2 Jazzy stack (Gazebo Harmonic, ros2_control, MoveIt 2) validated in simulation; hardware bridge is experimental and physical motion is unsupported in Jazzy.
+- [AT42QT1011 Capacitive Grip/Touch Sensor PCB](https://yunusemredanabas.com/projects/asmetal_sensor/): Capacitive grip/touch sensor PCB designed in KiCad, fabricated in-house on an LPKF S63, and bench-tested for industrial gripper applications at AS Robotics (COMAU Turkey).
+
+## Profiles & Lab
+
+- [GitHub (@yunusdanabas)](https://github.com/yunusdanabas): Open-source robotics, simulation, and control repositories.
+- [LinkedIn](https://www.linkedin.com/in/yunus-emre-danabas): Professional profile and experience history.
+- [Robot Control Lab (UT Dallas)](https://symplectomorphism.github.io/): Research group led by Assoc. Prof. Aykut C. Satici.
+
+## Earlier & Course Projects
+
+- [Panda-Base Digital Twin (TUM MIRMI)](https://yunusemredanabas.com/projects/panda_base_sim/): ROS Noetic, Gazebo 11, and RViz digital twin of a Franka Emika Panda mounted on a custom aluminium-profile base.
+- [Multiexplorer (TÜBİTAK BİLGEM)](https://yunusemredanabas.com/projects/multiexplorer/): Gazebo benchmark comparing 1-, 2-, and 3-robot TurtleBot3 frontier exploration, SLAM, and real-time map merging in ROS.
+- [3-RRP Planar Parallel Manipulator Analysis](https://yunusemredanabas.com/projects/3rrp_analysis/): Closed-form kinematics, workspace and isotropy metrics, and Kane vs. Lagrange dynamics validated in Simulink.
+- [2-DOF Manipulator Real-Time Control](https://yunusemredanabas.com/projects/2dof_manipulator/): MATLAB/Simulink and TI C2000 computed-torque and PD+gravity-compensation hardware-in-the-loop control for a 5-link planar robot.
+- [Planar Elbow Manipulator Design & Control](https://yunusemredanabas.com/projects/elbow_manipulator/): 2-DoF planar elbow manipulator integrating CAD, power electronics, and dual-loop trajectory tracking.
+- [FPGA-AirHockey on Nexys A7](https://yunusemredanabas.com/projects/fpga_airhockey/): Two-player Verilog FSM air-hockey game driving a 5×5 LED rink and real-time score displays.
